@@ -3,12 +3,12 @@ class DaeCli < Formula
   desc "DAE Agent Engine CLI"
   homepage "https://github.com/Nexogent-Technologies/devra-agent-engine"
   license "MIT OR Commercial"
-  version "0.0.0"
+  version "0.1.0-alpha.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/Nexogent-Technologies/devra-agent-engine/releases/download/v0.0.0/dae-cli-v0.0.0-macos-arm64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      url "https://github.com/Nexogent-Technologies/devra-agent-engine/releases/download/v0.1.0-alpha.2/dae-cli-v0.1.0-alpha.2-macos-arm64.tar.gz"
+      sha256 "6ecc5b1011a29dfc33d7c658fe10a4d3cdc9076fa2c77e21ad50d464dbb6ca02"
     end
   end
 
